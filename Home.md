@@ -1,0 +1,3 @@
+The basic idea behind RogaliCC is to have sample roguelike project at hand when talking with students at [Codecool](http://codecool.com), where I work as a mentor.
+
+It started to turn into something more interesting (at least in my head) when I realized it would be nice to mix roguelike with stealth. I love stealth games and finishing games without killing anyone if possible and I will try something like that here.
